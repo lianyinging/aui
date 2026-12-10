@@ -1,0 +1,31 @@
+
+.aui-task-list {
+  border-radius: 12px;
+  border: 1px solid var(--aui-border);
+  background: var(--aui-surface);
+  box-shadow: var(--aui-shadow-sm);
+  padding: 12px;
+  font-family: var(--aui-font);
+  width: 100%;
+}
+.aui-task-list__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+.aui-task-list__title { font-weight: 500; color: var(--aui-text); }
+.aui-task-list__count { color: var(--aui-text-subtle); }
+.aui-task-list__items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.aui-task-list__item {
+  display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--aui-text);
+}
+.aui-task-list__item--done { color: var(--aui-text-subtle); text-decoration: line-through; }
+.aui-task-list__check {
+  width: 14px; height: 14px; border-radius: 999px; border: 1px solid var(--aui-border-strong); flex-shrink: 0;
+}
+.aui-task-list__check--done {
+  border-color: var(--aui-success); background: var(--aui-success);
+}
+.aui-task-list__check--running { border-color: var(--aui-text); }

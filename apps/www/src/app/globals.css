@@ -1,0 +1,206 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ab-bg: var(--ab-bg);
+  --color-ab-bg-subtle: var(--ab-bg-subtle);
+  --color-ab-stage: var(--ab-stage-bg);
+  --color-ab-surface: var(--ab-surface);
+  --color-ab-surface-2: var(--ab-surface-2);
+  --color-ab-code: var(--ab-code-bg);
+  --color-ab-border: var(--ab-border);
+  --color-ab-border-strong: var(--ab-border-strong);
+  --color-ab-text: var(--ab-text);
+  --color-ab-muted: var(--ab-text-muted);
+  --color-ab-subtle: var(--ab-text-subtle);
+  --color-ab-accent: var(--ab-accent);
+  --color-ab-accent-hover: var(--ab-accent-hover);
+  --color-ab-accent-soft: var(--ab-accent-soft);
+  --color-ab-on-accent: var(--ab-on-accent);
+  --color-ab-success: var(--ab-success);
+  --color-ab-warning: var(--ab-warning);
+  --color-ab-danger: var(--ab-danger);
+
+  --radius-ab: var(--ab-radius);
+  --radius-ab-sm: var(--ab-radius-sm);
+  --radius-ab-lg: var(--ab-radius-lg);
+  --radius-ab-xl: var(--ab-radius-xl);
+
+  --shadow-ab-card: var(--ab-shadow-card);
+  --shadow-ab-elevated: var(--ab-shadow-elevated);
+  --shadow-ab-sm: var(--ab-shadow-sm);
+  --shadow-ab-md: var(--ab-shadow-md);
+
+  --font-sans: var(--font-inter), var(--font-noto-sc), "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo,
+    monospace;
+
+  --ease-ab-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-ab-out: cubic-bezier(0.17, 1, 0.32, 1);
+  --ease-ab-spring: cubic-bezier(0.35, 1.55, 0.65, 1);
+}
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --ab-bg: #fff;
+  --ab-bg-subtle: #f7f8fa;
+  --ab-stage-bg: #fafafa;
+  --ab-surface: #fff;
+  --ab-surface-2: #f4f5f7;
+  --ab-code-bg: #f4f5f7;
+  --ab-border: #e6e8ec;
+  --ab-border-strong: #d4d7dd;
+  --ab-text: #1a1a1a;
+  --ab-text-muted: #8c8c8c;
+  --ab-text-subtle: #8c8c8c;
+  --ab-accent: #1677ff;
+  --ab-accent-hover: #4096ff;
+  --ab-accent-soft: #e6f4ff;
+  --ab-on-accent: #fff;
+  --ab-success: #15a06a;
+  --ab-warning: #d98404;
+  --ab-danger: #dc2626;
+  --ab-shimmer-base: #e9ebef;
+  --ab-shimmer-hi: #f6f7f9;
+  --ab-shadow-sm: 0 1px 2px #0d121c0f;
+  --ab-shadow-md: 0 6px 24px -8px #0d121c2e;
+  --ab-shadow-lg: 0 24px 60px -20px #0d121c47;
+  --ab-radius-sm: 8px;
+  --ab-radius: 12px;
+  --ab-radius-lg: 12px;
+  --ab-radius-xl: 28px;
+  --ab-shadow-card: 0 0 0 0.5px #00000014, 0 1px 2px #0000000d,
+    0 2px 4px #00000005;
+  --ab-shadow-elevated: 0 0 0 0.5px #00000014, 0 1px 1px #0000000a,
+    0 3px 4px #1d1d1d05, 0 1.5px 3px #0000000a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  /* auto: sticky 顶栏/侧栏在滚轮滚动时更稳；锚点跳转仍可用 scroll-margin */
+  scroll-behavior: auto;
+  scrollbar-gutter: stable;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--ab-bg);
+  color: var(--ab-text);
+  font-family: var(--font-sans);
+  font-weight: 425;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--ab-accent) 14%, transparent);
+}
+
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+@keyframes blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes wave {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes orb-pulse {
+  0%,
+  100% {
+    transform: scale(0.85);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.shimmer-text {
+  background: linear-gradient(
+    90deg,
+    var(--ab-text-muted) 0%,
+    var(--ab-text) 40%,
+    var(--ab-text-muted) 80%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 1.8s linear infinite;
+}
+
+.card-enter {
+  animation: cardIn 360ms var(--ease-ab-smooth) both;
+}

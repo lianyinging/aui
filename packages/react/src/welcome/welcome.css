@@ -1,0 +1,68 @@
+.aui-welcome {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  max-width: 520px;
+  font-family: var(--aui-font);
+  color: var(--aui-text);
+}
+
+.aui-welcome--compact {
+  gap: 6px;
+  max-width: 420px;
+}
+
+.aui-welcome__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: var(--aui-surface-2);
+  color: var(--aui-text);
+  font-size: 20px;
+  line-height: 1;
+  box-shadow: var(--aui-shadow-sm);
+}
+
+.aui-welcome--compact .aui-welcome__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.aui-welcome__title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.25;
+}
+
+.aui-welcome--compact .aui-welcome__title {
+  font-size: 18px;
+}
+
+.aui-welcome__desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--aui-text-muted);
+  max-width: 36em;
+}
+
+.aui-welcome--compact .aui-welcome__desc {
+  font-size: 13px;
+}
+
+.aui-welcome__extra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}

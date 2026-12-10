@@ -1,0 +1,21 @@
+
+.aui-bot-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--aui-border);
+  background: var(--aui-surface-2);
+  color: var(--aui-text);
+  font-size: 14px;
+  box-shadow: var(--aui-shadow-sm);
+  font-family: var(--aui-font);
+  animation: aui-pulse-soft 2s ease-in-out infinite;
+}
+.aui-bot-avatars {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}

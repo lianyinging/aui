@@ -1,0 +1,36 @@
+
+.aui-voice-chat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--aui-font);
+}
+.aui-voice-chat__btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--aui-accent);
+  color: var(--aui-on-accent);
+  box-shadow: var(--aui-shadow-elevated);
+  cursor: pointer;
+}
+.aui-voice-chat__btn:hover { background: var(--aui-accent-hover); }
+.aui-voice-chat__ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--aui-accent) 30%, transparent);
+  animation: aui-orb-pulse 1.8s ease-out infinite;
+  pointer-events: none;
+}
+.aui-voice-chat__btn--idle .aui-voice-chat__ring { display: none; }
+.aui-voice-chat__label {
+  font-size: 12px;
+  color: var(--aui-text-subtle);
+}

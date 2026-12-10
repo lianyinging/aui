@@ -1,0 +1,161 @@
+
+.aui-orb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  color: var(--aui-text);
+}
+.aui-orb__dots { display: flex; gap: 3px; }
+.aui-orb__dot {
+  width: 4px; height: 4px; border-radius: 999px; background: currentColor;
+  animation: aui-orb-pulse 1.2s ease-in-out infinite;
+}
+.aui-orb__ring {
+  width: 16px; height: 16px; border-radius: 999px;
+  border: 1.5px solid color-mix(in srgb, currentColor 30%, transparent);
+  border-top-color: currentColor;
+  animation: aui-spin 1s linear infinite;
+}
+.aui-orb__pulse {
+  width: 10px; height: 10px; border-radius: 999px; background: currentColor;
+  animation: aui-orb-pulse 1.4s ease-in-out infinite;
+}
+.aui-orb__bars { display: flex; align-items: flex-end; gap: 2px; height: 14px; }
+.aui-orb__bar {
+  width: 2px; border-radius: 999px; background: currentColor; transform-origin: bottom;
+  animation: aui-wave 0.9s ease-in-out infinite;
+}
+.aui-orb__spin-box {
+  width: 14px; height: 14px; border-radius: 3px;
+  border: 1px solid color-mix(in srgb, currentColor 40%, transparent);
+  animation: aui-spin 1.6s linear infinite;
+}
+.aui-orb__arc { position: relative; width: 16px; height: 16px; }
+.aui-orb__arc-track {
+  position: absolute; inset: 0; border-radius: 999px; border: 1px solid var(--aui-border-strong);
+}
+.aui-orb__arc-spin {
+  position: absolute; inset: 0; border-radius: 999px;
+  border: 1px solid transparent; border-top-color: currentColor;
+  animation: aui-spin 1.1s linear infinite;
+}
+.aui-orb__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; }
+.aui-orb__grid-cell {
+  width: 6px; height: 6px; border-radius: 1px;
+  background: color-mix(in srgb, currentColor 70%, transparent);
+  animation: aui-pulse-soft 1.5s ease-in-out infinite;
+}
+.aui-orb__bloom { position: relative; width: 16px; height: 16px; display: flex; align-items: center; justify-content: center; }
+.aui-orb__bloom-ring {
+  position: absolute; width: 16px; height: 16px; border-radius: 999px;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+  animation: aui-orb-pulse 1.8s ease-in-out infinite;
+}
+.aui-orb__bloom-core { width: 6px; height: 6px; border-radius: 999px; background: currentColor; }
+.aui-orb__dash { display: flex; gap: 2px; }
+.aui-orb__dash-item {
+  width: 6px; height: 2px; border-radius: 999px; background: currentColor;
+  animation: aui-pulse-soft 1s ease-in-out infinite;
+}
+.aui-orb__orbit { position: relative; width: 16px; height: 16px; }
+.aui-orb__orbit-core {
+  position: absolute; inset: 3px; border-radius: 999px;
+  background: color-mix(in srgb, currentColor 80%, transparent);
+}
+.aui-orb__orbit-spin { position: absolute; inset: 0; animation: aui-spin 2s linear infinite; }
+.aui-orb__orbit-dot {
+  position: absolute; left: 50%; top: 0; width: 4px; height: 4px;
+  margin-left: -2px; border-radius: 999px; background: currentColor;
+}
+.aui-orb__wave { display: flex; align-items: center; gap: 2px; height: 12px; }
+.aui-orb__wave-bar {
+  width: 2px; border-radius: 999px; background: currentColor;
+  animation: aui-wave 1s ease-in-out infinite;
+}
+.aui-orb__square {
+  width: 12px; height: 12px; border: 1px solid currentColor;
+  animation: aui-orb-pulse 1.5s ease-in-out infinite;
+}
+.aui-orb__tri {
+  width: 0; height: 0;
+  border-left: 6px solid transparent; border-right: 6px solid transparent;
+  border-bottom: 10px solid color-mix(in srgb, currentColor 80%, transparent);
+  animation: aui-pulse-soft 1.3s ease-in-out infinite;
+}
+.aui-orb__hex {
+  width: 12px; height: 12px; rotate: 45deg;
+  border: 1px solid color-mix(in srgb, currentColor 70%, transparent);
+  animation: aui-spin 3s linear infinite;
+}
+.aui-orb__spark { position: relative; width: 12px; height: 12px; }
+.aui-orb__spark span {
+  position: absolute; background: currentColor;
+}
+.aui-orb__coil {
+  width: 14px; height: 14px; border-radius: 999px;
+  border: 1.5px dashed color-mix(in srgb, currentColor 60%, transparent);
+  animation: aui-spin 2.4s linear infinite;
+}
+.aui-orb__scan {
+  position: relative; width: 14px; height: 14px; overflow: hidden;
+  border-radius: 2px; border: 1px solid var(--aui-border-strong);
+}
+.aui-orb__scan-line {
+  position: absolute; left: 0; right: 0; height: 2px;
+  background: color-mix(in srgb, currentColor 70%, transparent);
+  animation: aui-wave 1.4s linear infinite;
+}
+.aui-orb__glow {
+  width: 8px; height: 8px; border-radius: 999px; background: currentColor;
+  box-shadow: 0 0 8px rgba(26, 26, 26, 0.45);
+  animation: aui-orb-pulse 1.6s ease-in-out infinite;
+}
+.aui-orb__tick {
+  font-size: 11px; font-weight: 500; font-variant-numeric: tabular-nums;
+  animation: aui-pulse-soft 1s infinite;
+}
+.aui-orb__fade { display: flex; gap: 2px; }
+.aui-orb__fade-dot { width: 6px; height: 6px; border-radius: 999px; background: currentColor; }
+.aui-orb__cross { position: relative; width: 12px; height: 12px; }
+.aui-orb__cross::before, .aui-orb__cross::after {
+  content: ""; position: absolute; background: color-mix(in srgb, currentColor 80%, transparent);
+}
+.aui-orb__cross::before { left: 50%; top: 0; width: 1.5px; height: 100%; transform: translateX(-50%); }
+.aui-orb__cross::after { left: 0; top: 50%; width: 100%; height: 1.5px; transform: translateY(-50%); }
+.aui-orb__petal { position: relative; width: 16px; height: 16px; }
+.aui-orb__petal span {
+  position: absolute; left: 50%; top: 50%; width: 4px; height: 8px;
+  margin-left: -2px; margin-top: -8px; border-radius: 999px;
+  background: color-mix(in srgb, currentColor 70%, transparent);
+  transform-origin: bottom center;
+}
+.aui-orb__ladder { display: flex; flex-direction: column; gap: 2px; }
+.aui-orb__ladder span {
+  height: 2px; border-radius: 999px; background: currentColor;
+  animation: aui-pulse-soft 1.2s infinite;
+}
+.aui-orb__radar {
+  position: relative; width: 16px; height: 16px; border-radius: 999px;
+  border: 1px solid var(--aui-border-strong);
+}
+.aui-orb__radar-arm {
+  position: absolute; left: 50%; top: 50%; width: 1px; height: 50%;
+  background: currentColor; transform-origin: top center;
+  animation: aui-spin 1.5s linear infinite;
+}
+.aui-orb__atom { position: relative; width: 16px; height: 16px; }
+.aui-orb__atom-core {
+  position: absolute; inset: 5px; border-radius: 999px; background: currentColor;
+}
+.aui-orb__atom-ring {
+  position: absolute; inset: 0; border-radius: 999px;
+  border: 1px solid color-mix(in srgb, currentColor 30%, transparent);
+  animation: aui-spin 2s linear infinite;
+}
+.aui-orbs {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px 16px;
+}

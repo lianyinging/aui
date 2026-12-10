@@ -1,0 +1,19 @@
+.aui-provider {
+  font-family: var(--aui-font);
+  color: var(--aui-text);
+  background: var(--aui-bg);
+}
+
+.aui-provider--compact {
+  --aui-layout-gap: 8px;
+  --aui-layout-pad: 10px;
+  --aui-sidebar-width: 220px;
+  --aui-drawer-width: 340px;
+}
+
+.aui-provider:not(.aui-provider--compact) {
+  --aui-layout-gap: 12px;
+  --aui-layout-pad: 16px;
+  --aui-sidebar-width: 260px;
+  --aui-drawer-width: 380px;
+}

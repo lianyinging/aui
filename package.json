@@ -1,0 +1,22 @@
+{
+  "name": "aui-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "pnpm --filter @aui/www dev",
+    "build": "pnpm --filter @aui/react build && pnpm --filter @aui/vue build && pnpm --filter @aui/www build",
+    "build:react": "pnpm --filter @aui/react build",
+    "build:vue": "pnpm --filter @aui/vue build",
+    "lint": "pnpm -r lint",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "pnpm build:react && pnpm build:vue && changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.8"
+  },
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,344 @@
+.aui-docs-shell {
+  background:
+    radial-gradient(ellipse 80% 40% at 50% -10%, rgba(22, 119, 255, 0.06), transparent 60%),
+    #fff;
+}
+
+.aui-docs-sidebar-spacer {
+  width: 248px;
+}
+
+.aui-docs-sidebar-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.aui-docs-sidebar-scroll::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* 桌面端 fixed，彻底脱离页面滚动，避免 sticky 重算抖动 */
+@media (min-width: 1024px) {
+  .aui-docs-sidebar {
+    position: fixed;
+    top: 72px;
+    bottom: 0;
+    /* 对齐 max-w-[1280px] + px-6 容器左缘 */
+    left: max(1.5rem, calc(50vw - 640px + 1.5rem));
+    z-index: 30;
+    width: 248px;
+    background: #fff;
+  }
+
+  .aui-docs-sidebar-scroll {
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-bottom: 3rem;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+.aui-docs-sidebar-group {
+  padding: 0.35rem 0 0.85rem;
+  border-bottom: 1px solid rgba(5, 5, 5, 0.06);
+}
+
+.aui-docs-sidebar-group:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.aui-docs-sidebar-group__title {
+  padding: 0.35rem 0.75rem 0.45rem;
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.45);
+  letter-spacing: 0.02em;
+}
+
+.aui-docs-sidebar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.aui-docs-sidebar-link {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  border-radius: 8px;
+  padding: 0.4rem 0.75rem;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: rgba(0, 0, 0, 0.75);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.aui-docs-sidebar-link__en {
+  font-weight: 500;
+  color: inherit;
+}
+
+.aui-docs-sidebar-link__zh {
+  color: rgba(0, 0, 0, 0.45);
+  font-weight: 400;
+}
+
+.aui-docs-sidebar-link:hover {
+  background: rgba(0, 0, 0, 0.04);
+  color: #1677ff;
+}
+
+.aui-docs-sidebar-link:hover .aui-docs-sidebar-link__zh {
+  color: #1677ff;
+}
+
+.aui-docs-sidebar-link.is-active {
+  background: #e6f4ff;
+  color: #1677ff;
+}
+
+.aui-docs-sidebar-link.is-active .aui-docs-sidebar-link__en,
+.aui-docs-sidebar-link.is-active .aui-docs-sidebar-link__zh {
+  color: #1677ff;
+  font-weight: 500;
+}
+
+.aui-docs-link {
+  color: #1677ff;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.aui-docs-link:hover {
+  color: #4096ff;
+}
+
+.aui-docs-code-inline {
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.04);
+  padding: 0.1rem 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  color: #c41d7f;
+}
+
+.aui-docs-search {
+  height: 44px;
+  width: 100%;
+  border: 1px solid #e6e8ec;
+  border-radius: 10px;
+  background: #fff;
+  padding: 0 1rem 0 2.5rem;
+  font-size: 14px;
+  color: #1a1a1a;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.aui-docs-search::placeholder {
+  color: #bfbfbf;
+}
+
+.aui-docs-search:focus {
+  border-color: #1677ff;
+  box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.12);
+}
+
+.aui-docs-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+  background: #fff;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.aui-docs-card:hover {
+  border-color: #d6e4ff;
+  box-shadow: 0 8px 24px -12px rgba(22, 119, 255, 0.28);
+  transform: translateY(-2px);
+}
+
+.aui-docs-demo {
+  overflow: visible;
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.aui-docs-demo__stage {
+  display: flex;
+  min-height: 200px;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+  background:
+    linear-gradient(180deg, #fafafa 0%, #fff 100%);
+  padding: 2rem;
+  border-radius: 12px 12px 0 0;
+}
+
+/* 仅「独立输入仓」演示加高并贴底；布局壳内嵌 cabin 不触发，避免整块被顶下去 */
+.aui-docs-demo__stage:has(.aui-docs-cabin-demo) {
+  min-height: 420px;
+  align-items: flex-end;
+  padding-top: 5.5rem;
+  padding-bottom: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .aui-docs-demo__stage:has(.aui-docs-cabin-demo) {
+    min-height: 480px;
+    padding-top: 7rem;
+    padding-bottom: 3rem;
+  }
+}
+
+/* 布局容器演示：铺满宽度、正常居中，不被 cabin 贴底规则影响 */
+.aui-docs-demo__stage:has(.aui-chat-layout),
+.aui-docs-demo__stage:has(.aui-chat-panel),
+.aui-docs-demo__stage:has(.aui-assistant-drawer) {
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.aui-docs-demo__stage:has(.aui-chat-layout) > *,
+.aui-docs-demo__stage:has(.aui-chat-panel) > *,
+.aui-docs-demo__stage:has(.aui-assistant-drawer) > * {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .aui-docs-demo__stage:has(.aui-chat-layout),
+  .aui-docs-demo__stage:has(.aui-chat-panel),
+  .aui-docs-demo__stage:has(.aui-assistant-drawer) {
+    padding: 1.5rem;
+  }
+}
+
+.aui-docs-demo__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-top: 1px solid #f0f0f0;
+  background: #fafafa;
+  padding: 0.55rem 1rem;
+}
+
+.aui-docs-demo__code {
+  overflow-x: auto;
+  border-top: 1px solid #f0f0f0;
+  background: #141414;
+  padding: 1rem;
+  color: #e8eaed;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.aui-docs-api {
+  overflow-x: auto;
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+}
+
+.aui-docs-api table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+.aui-docs-api thead {
+  background: #fafafa;
+  color: #8c8c8c;
+}
+
+.aui-docs-api th,
+.aui-docs-api td {
+  padding: 0.7rem 0.85rem;
+  border-top: 1px solid #f0f0f0;
+  vertical-align: top;
+}
+
+.aui-docs-api thead th {
+  border-top: 0;
+  font-weight: 500;
+}
+
+.aui-docs-api .type {
+  color: #1677ff;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  word-break: break-all;
+}
+
+.aui-docs-toc a {
+  display: block;
+  border-left: 2px solid transparent;
+  padding: 0.25rem 0 0.25rem 0.75rem;
+  color: #8c8c8c;
+  font-size: 13px;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.aui-docs-toc a:hover {
+  border-left-color: #1677ff;
+  color: #1677ff;
+}
+
+.aui-docs-pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.aui-docs-pager a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  text-decoration: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.aui-docs-pager a:hover {
+  border-color: #91caff;
+  box-shadow: 0 6px 18px -12px rgba(22, 119, 255, 0.35);
+}
+
+.aui-docs-pager .label {
+  color: #8c8c8c;
+  font-size: 12px;
+}
+
+.aui-docs-pager .title {
+  color: #1677ff;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.aui-docs-pager a.is-next {
+  text-align: right;
+  align-items: flex-end;
+}

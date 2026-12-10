@@ -1,0 +1,19 @@
+.aui-thinking {
+  display: inline-block;
+  font-family: var(--aui-font);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+  background: linear-gradient(
+    90deg,
+    var(--aui-text-muted) 0%,
+    var(--aui-text) 40%,
+    var(--aui-text-muted) 80%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: aui-shimmer 1.8s linear infinite;
+}

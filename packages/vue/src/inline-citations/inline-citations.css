@@ -1,0 +1,23 @@
+
+.aui-citations {
+  font-family: var(--aui-font);
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--aui-text);
+}
+.aui-citations__body { margin: 0; }
+.aui-citations__sup {
+  margin-left: 2px;
+  font-size: 10px;
+  color: var(--aui-text-subtle);
+}
+.aui-citations__footer {
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--aui-border);
+  font-size: 11px;
+  color: var(--aui-text-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}

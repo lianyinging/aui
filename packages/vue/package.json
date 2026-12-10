@@ -1,0 +1,54 @@
+{
+  "name": "@aui/vue",
+  "version": "0.1.0",
+  "description": "UI components for AI agents — Vue 3",
+  "license": "MIT",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "type": "module",
+  "main": "./dist/aui-vue.cjs",
+  "module": "./dist/aui-vue.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/aui-vue.js",
+      "require": "./dist/aui-vue.cjs"
+    },
+    "./styles.css": "./dist/aui-vue.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch",
+    "lint": "vue-tsc --noEmit"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "typescript": "^5.9.3",
+    "vite": "^6.3.5",
+    "vite-plugin-dts": "^4.5.4",
+    "vue": "^3.5.22",
+    "vue-tsc": "^2.2.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "aui",
+    "vue",
+    "ai",
+    "agent",
+    "ui",
+    "components"
+  ]
+}

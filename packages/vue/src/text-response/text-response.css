@@ -1,0 +1,15 @@
+
+.aui-text-response {
+  font-family: var(--aui-font);
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--aui-text);
+  margin: 0;
+}
+.aui-text-response code {
+  border-radius: 4px;
+  background: var(--aui-code);
+  padding: 2px 4px;
+  font-family: var(--aui-font-mono);
+  font-size: 12px;
+}

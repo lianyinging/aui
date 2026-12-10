@@ -1,0 +1,152 @@
+.aui-conversations {
+  width: 100%;
+  font-family: var(--aui-font);
+  color: var(--aui-text);
+}
+
+.aui-conversations__title {
+  margin-bottom: 10px;
+  padding: 0 4px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--aui-text-subtle);
+  letter-spacing: 0.02em;
+}
+
+.aui-conversations__empty {
+  padding: 20px 12px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--aui-text-subtle);
+  border: 1px dashed var(--aui-border);
+  border-radius: 12px;
+}
+
+.aui-conversations__body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.aui-conversations__group-label {
+  margin: 0 4px 6px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--aui-text-subtle);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.aui-conversations__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.aui-conversations__item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  margin: 0;
+  padding: 10px 12px;
+  text-align: left;
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  transition:
+    background 0.16s var(--aui-ease),
+    border-color 0.16s var(--aui-ease);
+}
+
+.aui-conversations__item:hover:not(:disabled) {
+  background: var(--aui-bg-subtle);
+}
+
+.aui-conversations__item:focus-visible {
+  outline: 2px solid var(--aui-accent);
+  outline-offset: 2px;
+}
+
+.aui-conversations__item--active {
+  background: var(--aui-accent-soft);
+  border-color: var(--aui-border);
+}
+
+.aui-conversations__item--disabled,
+.aui-conversations__item:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.aui-conversations__main {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.aui-conversations__label {
+  font-size: 13.5px;
+  font-weight: 550;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.aui-conversations__desc {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--aui-text-subtle);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.aui-conversations__meta {
+  display: flex;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  padding-top: 1px;
+}
+
+.aui-conversations__time {
+  font-size: 11px;
+  color: var(--aui-text-subtle);
+  white-space: nowrap;
+}
+
+.aui-conversations__badge {
+  display: inline-flex;
+  min-width: 18px;
+  height: 18px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--aui-accent);
+  color: var(--aui-on-accent);
+  font-size: 10px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.aui-conversations__badge--dot {
+  min-width: 8px;
+  width: 8px;
+  height: 8px;
+  padding: 0;
+}

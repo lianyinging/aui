@@ -1,0 +1,49 @@
+
+.aui-thinking-reasoning {
+  font-family: var(--aui-font);
+  color: var(--aui-text);
+  width: 100%;
+}
+.aui-thinking-reasoning__header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--aui-text-subtle);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.aui-thinking-reasoning__label {
+  font-weight: 500;
+  background: linear-gradient(90deg, var(--aui-text-muted) 0%, var(--aui-text) 40%, var(--aui-text-muted) 80%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: aui-shimmer 1.8s linear infinite;
+}
+.aui-thinking-reasoning__chevron {
+  opacity: 0.6;
+  transition: transform 0.2s var(--aui-ease);
+}
+.aui-thinking-reasoning__chevron--open {
+  transform: rotate(180deg);
+}
+.aui-thinking-reasoning__body {
+  overflow: hidden;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--aui-text-subtle);
+  max-height: 160px;
+  mask-image: linear-gradient(transparent 0px, #000 12px, #000 calc(100% - 12px), transparent 100%);
+}
+.aui-thinking-reasoning__body p {
+  margin: 0 0 8px;
+}
+.aui-thinking-reasoning__body p:last-child {
+  margin-bottom: 0;
+}

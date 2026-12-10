@@ -1,0 +1,113 @@
+
+.aui-message-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--aui-font);
+}
+
+.aui-message-actions__group {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.aui-message-actions__btn {
+  border: 0;
+  background: transparent;
+  color: var(--aui-text-subtle);
+  cursor: pointer;
+  font: inherit;
+}
+
+.aui-message-actions__btn:hover,
+.aui-message-actions__btn--active {
+  color: var(--aui-text);
+}
+
+/* ── pill（旧胶囊文字样式） ── */
+.aui-message-actions--pill {
+  border-radius: 999px;
+  border: 1px solid var(--aui-border);
+  background: var(--aui-surface);
+  padding: 4px 6px;
+  box-shadow: var(--aui-shadow-sm);
+  gap: 4px;
+}
+
+.aui-message-actions--pill .aui-message-actions__btn {
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.aui-message-actions--pill .aui-message-actions__btn:hover,
+.aui-message-actions--pill .aui-message-actions__btn--active {
+  background: var(--aui-accent-soft);
+}
+
+/* ── footnote（图标脚注） ── */
+.aui-message-actions--footnote {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 28px;
+}
+
+.aui-message-actions--footnote .aui-message-actions__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  padding: 0;
+  color: #8b8f98;
+}
+
+.aui-message-actions--footnote .aui-message-actions__btn:hover,
+.aui-message-actions--footnote .aui-message-actions__btn--active {
+  color: var(--aui-text);
+  background: var(--aui-accent-soft);
+}
+
+.aui-message-actions__meta {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0;
+  min-width: 0;
+  color: #a0a4ad;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.aui-message-actions__meta-item {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.aui-message-actions__meta-item + .aui-message-actions__meta-item::before {
+  content: "·";
+  margin: 0 6px;
+  color: #c0c4cc;
+}
+
+.aui-message-actions__meta-link {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font: inherit;
+  color: #1677ff;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.aui-message-actions__meta-link:hover {
+  color: #4096ff;
+  text-decoration: underline;
+}

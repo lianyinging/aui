@@ -1,0 +1,85 @@
+:root {
+  --aui-bg: #ffffff;
+  --aui-bg-subtle: #f7f8fa;
+  --aui-surface: #ffffff;
+  --aui-surface-2: #f4f5f7;
+  --aui-border: #e6e8ec;
+  --aui-border-strong: #d4d7dd;
+  --aui-text: #1a1a1a;
+  --aui-text-muted: #a1a1a1;
+  --aui-text-subtle: #a1a1a1;
+  --aui-accent: #0b0d12;
+  --aui-accent-hover: #2a2f3a;
+  --aui-accent-soft: #f0f1f3;
+  --aui-on-accent: #ffffff;
+  --aui-success: #15a06a;
+  --aui-code: #f4f5f7;
+  --aui-shimmer-base: #eceef2;
+  --aui-shimmer-hi: #f8f9fb;
+  --aui-radius: 12px;
+  --aui-radius-xl: 16px;
+  --aui-shadow-sm: 0 1px 2px #0000000a;
+  --aui-shadow-card: 0 0 0 0.5px #00000014, 0 1px 2px #0000000d,
+    0 2px 4px #00000005;
+  --aui-shadow-elevated: 0 0 0 0.5px #00000014, 0 1px 1px #0000000a,
+    0 3px 4px #1d1d1d05, 0 1.5px 3px #0000000a;
+  --aui-font: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  --aui-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+  --aui-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes aui-shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+@keyframes aui-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes aui-pulse-soft {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes aui-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes aui-wave {
+  0%,
+  100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes aui-orb-pulse {
+  0%,
+  100% {
+    transform: scale(0.85);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

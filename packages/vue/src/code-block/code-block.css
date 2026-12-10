@@ -1,0 +1,37 @@
+
+.aui-code-block {
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--aui-border);
+  background: var(--aui-code);
+  box-shadow: var(--aui-shadow-sm);
+  font-family: var(--aui-font);
+  width: 100%;
+}
+.aui-code-block__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--aui-border);
+  padding: 6px 12px;
+  font-size: 11px;
+  color: var(--aui-text-subtle);
+}
+.aui-code-block__copy {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+.aui-code-block__copy:hover { color: var(--aui-text); }
+.aui-code-block__pre {
+  margin: 0;
+  overflow-x: auto;
+  padding: 12px;
+  font-family: var(--aui-font-mono);
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--aui-text);
+}

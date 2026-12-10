@@ -1,0 +1,39 @@
+
+.aui-image-gen {
+  width: 205px;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--aui-border);
+  background: var(--aui-surface-2);
+  box-shadow: var(--aui-shadow-sm);
+  font-family: var(--aui-font);
+}
+.aui-image-gen__canvas {
+  position: relative;
+  aspect-ratio: 1;
+  background: linear-gradient(110deg, var(--aui-shimmer-base) 20%, var(--aui-shimmer-hi) 40%, var(--aui-shimmer-base) 60%);
+  background-size: 200% 100%;
+  animation: aui-shimmer 2s linear infinite;
+}
+.aui-image-gen__grid {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+  opacity: 0.3;
+}
+.aui-image-gen__grid span {
+  border: 0.5px solid color-mix(in srgb, var(--aui-border-strong) 40%, transparent);
+}
+.aui-image-gen__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  font-size: 11px;
+  color: var(--aui-text-subtle);
+}
+.aui-image-gen__meta span:last-child {
+  font-variant-numeric: tabular-nums;
+}

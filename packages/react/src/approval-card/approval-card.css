@@ -1,0 +1,44 @@
+
+.aui-approval-card {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--aui-border);
+  background: var(--aui-surface);
+  padding: 14px;
+  box-shadow: var(--aui-shadow-sm);
+  font-family: var(--aui-font);
+}
+.aui-approval-card__title {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--aui-text);
+}
+.aui-approval-card__desc {
+  margin: 4px 0 0;
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--aui-text-subtle);
+}
+.aui-approval-card__actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.aui-approval-card__btn {
+  flex: 1;
+  border: 0;
+  border-radius: 999px;
+  padding: 6px 0;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.aui-approval-card__btn--approve {
+  background: var(--aui-accent);
+  color: var(--aui-on-accent);
+}
+.aui-approval-card__btn--approve:hover { background: var(--aui-accent-hover); }
+.aui-approval-card__btn--reject {
+  background: var(--aui-accent-soft);
+  color: var(--aui-text);
+}

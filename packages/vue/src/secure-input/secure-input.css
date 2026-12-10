@@ -1,0 +1,34 @@
+
+.aui-secure-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--aui-border);
+  background: var(--aui-surface);
+  padding: 10px 12px;
+  box-shadow: var(--aui-shadow-sm);
+  font-family: var(--aui-font);
+}
+.aui-secure-input__icon { color: var(--aui-text-subtle); flex-shrink: 0; }
+.aui-secure-input__field {
+  flex: 1;
+  border: 0;
+  outline: none;
+  background: transparent;
+  font-family: var(--aui-font-mono);
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  color: var(--aui-text);
+  min-width: 0;
+}
+.aui-secure-input__toggle {
+  border: 0;
+  background: transparent;
+  color: var(--aui-text-subtle);
+  font-size: 11px;
+  cursor: pointer;
+  padding: 0;
+}
+.aui-secure-input__toggle:hover { color: var(--aui-text); }

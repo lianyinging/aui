@@ -1,0 +1,17 @@
+
+.aui-audio-waves {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 40px;
+  color: var(--aui-text);
+}
+.aui-audio-waves__bar {
+  width: 3px;
+  border-radius: 999px;
+  background: color-mix(in srgb, currentColor 80%, transparent);
+  transform-origin: bottom;
+  animation-name: aui-wave;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}

@@ -1,0 +1,48 @@
+
+.aui-agent-runs {
+  font-family: var(--aui-font);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.aui-agent-runs__row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--aui-text);
+}
+.aui-agent-runs__row--pending {
+  color: var(--aui-text-subtle);
+}
+.aui-agent-runs__dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  border: 1px solid var(--aui-border-strong);
+  font-size: 9px;
+  flex-shrink: 0;
+}
+.aui-agent-runs__dot--done {
+  border-color: var(--aui-success);
+  background: color-mix(in srgb, var(--aui-success) 10%, transparent);
+  color: var(--aui-success);
+}
+.aui-agent-runs__dot--running {
+  border-color: var(--aui-text);
+  color: var(--aui-text);
+}
+.aui-agent-runs__running {
+  margin-left: auto;
+  font-size: 11px;
+  background: linear-gradient(90deg, var(--aui-text-muted) 0%, var(--aui-text) 40%, var(--aui-text-muted) 80%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: aui-shimmer 1.8s linear infinite;
+}

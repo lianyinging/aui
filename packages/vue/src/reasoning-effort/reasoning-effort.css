@@ -1,0 +1,36 @@
+
+.aui-reasoning-effort {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  font-family: var(--aui-font);
+}
+.aui-reasoning-effort__label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--aui-text-subtle);
+}
+.aui-reasoning-effort__group {
+  display: flex;
+  gap: 4px;
+  border-radius: 999px;
+  background: var(--aui-accent-soft);
+  padding: 4px;
+}
+.aui-reasoning-effort__option {
+  flex: 1;
+  border: 0;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--aui-text-subtle);
+  background: transparent;
+  cursor: pointer;
+}
+.aui-reasoning-effort__option--active {
+  background: var(--aui-surface);
+  color: var(--aui-text);
+  box-shadow: var(--aui-shadow-sm);
+}

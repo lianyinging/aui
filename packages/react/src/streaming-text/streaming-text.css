@@ -1,0 +1,17 @@
+
+.aui-streaming-text {
+  font-family: var(--aui-font);
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--aui-text);
+  margin: 0;
+}
+.aui-streaming-text__cursor {
+  display: inline-block;
+  width: 2px;
+  height: 14px;
+  margin-left: 2px;
+  translate: 0 2px;
+  background: var(--aui-text);
+  animation: aui-blink 1s step-end infinite;
+}
