@@ -7,6 +7,8 @@
     "build": "pnpm --filter @aui/react build && pnpm --filter @aui/vue build && pnpm --filter @aui/www build",
     "build:react": "pnpm --filter @aui/react build",
     "build:vue": "pnpm --filter @aui/vue build",
+    "build:www": "pnpm --filter @aui/www build",
+    "build:pages": "pnpm build:react && GITHUB_PAGES=true pnpm --filter @aui/www build",
     "lint": "pnpm -r lint",
     "changeset": "changeset",
     "version-packages": "changeset version",

@@ -6,8 +6,11 @@ AUI（Agent UI）是一套面向智能体 / AI Chat 产品的开源组件库，�
 
 支持 **React** 与 **Vue 3**，MIT 许可，可免费商用。
 
+🌐 **在线文档站**：[https://lianyinging.github.io/aui/](https://lianyinging.github.io/aui/)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![pnpm](https://img.shields.io/badge/package%20manager-pnpm-orange.svg)](https://pnpm.io)
+[![GitHub Pages](https://img.shields.io/badge/docs-GitHub%20Pages-222.svg)](https://lianyinging.github.io/aui/)
 
 ---
 
