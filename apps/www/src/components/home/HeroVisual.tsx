@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { withBasePath } from "@/lib/base-path";
 
 export function HeroVisual() {
   return (
@@ -10,7 +11,7 @@ export function HeroVisual() {
 
       <div className="aui-hero-visual__orb">
         <Image
-          src="/brand/logo.png"
+          src={withBasePath("/brand/logo.png")}
           alt=""
           width={340}
           height={340}

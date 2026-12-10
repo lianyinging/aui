@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { withBasePath } from "@/lib/base-path";
 
 type LogoProps = {
   className?: string;
@@ -16,7 +17,7 @@ export function Logo({
   return (
     <span className={`inline-flex items-center gap-2 text-ab-text ${className}`}>
       <Image
-        src="/brand/logo.png"
+        src={withBasePath("/brand/logo.png")}
         alt=""
         width={size}
         height={size}

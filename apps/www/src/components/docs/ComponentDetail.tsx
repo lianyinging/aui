@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { withBasePath } from "@/lib/base-path";
 import Link from "next/link";
 import { useMemo, useState, type ReactNode } from "react";
 import type { CatalogComponent } from "@/data/components";
@@ -288,7 +289,7 @@ function AuthorChip() {
   return (
     <span className="inline-flex items-center gap-2 rounded-full border border-ab-border bg-ab-surface py-1 pr-3 pl-1 shadow-ab-sm">
       <Image
-        src="/brand/logo.png"
+        src={withBasePath("/brand/logo.png")}
         alt=""
         width={24}
         height={24}
